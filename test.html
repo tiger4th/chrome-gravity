@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrome Gravity Test</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+        .box {
+            width: 100px;
+            height: 100px;
+            background: #3498db;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px;
+            float: left;
+        }
+        .circle {
+            width: 80px;
+            height: 80px;
+            background: #e74c3c;
+            border-radius: 50%;
+            margin: 10px;
+            float: left;
+        }
+        h1 {
+            clear: both;
+            background: #2c3e50;
+            color: white;
+            padding: 10px;
+            display: inline-block;
+        }
+        p {
+            background: #fff;
+            padding: 10px;
+            border: 1px solid #ccc;
+            max-width: 300px;
+        }
+        img {
+            width: 200px;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <h1>Gravity Test Page</h1>
+    <p>This is a paragraph that should fall.</p>
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="circle"></div>
+    <div class="box" style="background: #9b59b6;">Box 3</div>
+    <img src="https://via.placeholder.com/200" alt="Placeholder">
+    
+    <script src="lib/matter.min.js"></script>
+    <script src="content.js"></script>
+</body>
+</html>
